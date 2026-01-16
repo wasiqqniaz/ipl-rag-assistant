@@ -1,0 +1,13 @@
+fastapi
+pydantic
+uvicorn
+python-dotenv
+langchain-core
+langchain-community
+langchain-huggingface
+langchain-chroma
+langchain-groq
+chromadb
+sentence-transformers
+streamlit
+requests
